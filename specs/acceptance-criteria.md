@@ -1,0 +1,1 @@
+*   **Criterio 3 (Almuerzo):** Dado que es la 1:00 PM, cuando un cliente intenta reservar una cita, entonces el sistema debe rechazar la reserva indicando que el barbero está en horario de almuerzo.
